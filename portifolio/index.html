@@ -3,39 +3,136 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio Walmir M Neto</title>
+    <title>Portfólio — Walmir Monteiro Neto</title>
 
     <!-- Normalize CSS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" 
-        integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+        integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-        
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="assets/fonts/neue-machina-regular.otf">
-
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="assets/css/global.css">
     <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/acordeon.css">
+    <link rel="stylesheet" href="assets/css/skills.css">
+    <link rel="stylesheet" href="assets/css/languages.css">
+    <link rel="stylesheet" href="assets/css/portfolio.css">
+    <link rel="stylesheet" href="assets/css/experience.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
 </head>
 <body>
-    <div class="main">
+    <main class="main">
         <header class="header">
-            <img class="photo" src="/portifolio/assets/img/photo.jpeg" alt="Foto de Perfil">
+            <img src="assets/img/photo.jpeg" alt="Foto de Perfil de Walmir Monteiro Neto" class="photo" id="profile.photo">
 
-
-            <h1 class="title">Olá, eu sou Walmir M Neto</h1>
-
+            <h1 class="title">
+                Olá, <br>eu sou <span id="profile.name">Carregando...</span>
+            </h1>
 
             <div class="information">
-                <p class="job">Desenvolvedor Pleno na Argus</p>
-                <p class="location">Lagarto-SE</p>
-                <p class="phone">(79) 9 9630-1992</p>
-                <p class="email">walmirneto1990@gmail.com</p>
+                <p class="job" id="profile.job">Carregando...</p>
+                <p class="location" id="profile.location">Carregando...</p>
+                <p class="phone">
+                    <a href="tel:+5579996301992" id="profile.phone">Carregando...</a>
+                </p>
+                <p class="email">
+                    <a href="mailto:walmirneto1990@gmail.com" id="profile.email">Carregando...</a>
+                </p>
+                <p class="linkedin">
+                    <a href="https://www.linkedin.com/in/walmir-monteiro-neto/" target="_blank" rel="noopener noreferrer" id="profile.linkedin">linkedin.com/in/walmir-monteiro-neto</a>
+                </p>
+                <p class="github">
+                    <a href="https://github.com/Walmir11" target="_blank" rel="noopener noreferrer" id="profile.github">github.com/Walmir11</a>
+                </p>
             </div>
         </header>
-    </div>
-    
+
+        <section class="acordeon open">
+            <button class="trigger" type="button" aria-expanded="true">
+                <h2>Skills</h2>
+            </button>
+
+            <div class="content">
+                <div class="skills">
+                    <section class="tools">
+                        <h3>Ferramentas e Tecnologias:</h3>
+                        <ul id="profile.skills.hardSkills"></ul>
+                    </section>
+
+                    <section class="personal">
+                        <h3>Pessoal:</h3>
+                        <ul id="profile.skills.softSkills">
+                            <li>Carregando...</li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <section class="acordeon">
+            <button class="trigger" type="button" aria-expanded="false">
+                <h2>Idiomas</h2>
+            </button>
+
+            <div class="content">
+                <ul class="languages" id="profile.languages">
+                    <li>Carregando...</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="acordeon">
+            <button class="trigger" type="button" aria-expanded="false">
+                <h2>Portfólio &amp; Registros INPI</h2>
+            </button>
+
+            <div class="content">
+                <ul class="portfolio" id="profile.portfolio">
+                    <li>Carregando...</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="acordeon">
+            <button class="trigger" type="button" aria-expanded="false">
+                <h2>Experiência Profissional</h2>
+            </button>
+
+            <div class="content">
+                <ul class="experience" id="profile.professionalExperience">
+                    <li>Carregando...</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="acordeon">
+            <button class="trigger" type="button" aria-expanded="false">
+                <h2>Formação &amp; Certificações</h2>
+            </button>
+
+            <div class="content">
+                <ul class="experience" id="profile.education">
+                    <li>Carregando...</li>
+                </ul>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <span>Walmir Monteiro Neto &copy; 2026 — Projeto Formação JavaScript Developer (DIO)</span>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/walmir-monteiro-neto/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/Walmir11" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="assets/js/acordeon.js"></script>
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>

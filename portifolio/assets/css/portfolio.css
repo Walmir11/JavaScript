@@ -1,0 +1,70 @@
+.portfolio {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    gap: 1.25rem;
+}
+
+.portfolio li {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-bottom: 1.15rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.portfolio li:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.portfolio li .title {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-family: 'Space Grotesk', 'Open Sans', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0 0 0.4rem;
+    line-height: 1.35;
+}
+
+.portfolio li .title.github::before,
+.portfolio li .title.inpi::before {
+    content: '';
+    display: inline-block;
+    flex-shrink: 0;
+    width: 1.2rem;
+    height: 1.2rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin-right: 0.55rem;
+}
+
+.portfolio li .title.github::before {
+    background-image: url('../img/icons/github.svg');
+}
+
+.portfolio li .title.inpi::before {
+    background-image: url('../img/icons/award.svg');
+}
+
+.portfolio li .description {
+    margin: 0 0 0.45rem;
+    font-size: 0.94rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.portfolio li a {
+    font-size: 0.9rem;
+    word-break: break-all;
+    color: #e0e7ff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

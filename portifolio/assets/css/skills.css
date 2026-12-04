@@ -1,0 +1,78 @@
+.skills {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.skills h3 {
+    font-family: 'Space Grotesk', 'Open Sans', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0 0 1rem;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.skills .tools ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skills .tools ul li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.4rem;
+}
+
+.skills .tools ul li img {
+    width: 52px;
+    height: 52px;
+    transition: transform 0.2s ease;
+}
+
+.skills .tools ul li:hover img {
+    transform: translateY(-3px) scale(1.06);
+}
+
+.skills .tools ul li span {
+    font-size: 0.78rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.2;
+}
+
+.skills .personal ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.skills .personal ul li {
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+@media only screen and (min-width: 768px) {
+    .skills {
+        display: grid;
+        grid-template-columns: 1.15fr 1fr;
+        gap: 2.5rem;
+        align-items: start;
+    }
+
+    .skills .tools ul {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .skills .tools ul li img {
+        width: 56px;
+        height: 56px;
+    }
+}

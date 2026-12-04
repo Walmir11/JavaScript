@@ -1,0 +1,5 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="56" height="56" rx="14" stroke="#FFFFFF" stroke-width="2.5" fill="rgba(255,255,255,0.06)"/>
+  <text x="27" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Open Sans, sans-serif" font-weight="700" font-size="24">Se</text>
+  <path d="M40 22L44 26L52 17" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

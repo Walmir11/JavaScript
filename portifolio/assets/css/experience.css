@@ -1,0 +1,56 @@
+.experience {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    gap: 1.25rem;
+}
+
+.experience li {
+    padding-bottom: 1.15rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.experience li:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.experience li .title {
+    font-family: 'Space Grotesk', 'Open Sans', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0 0 0.35rem;
+    line-height: 1.35;
+}
+
+.experience li .period {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0 0 0.55rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.experience li .period::before {
+    content: '';
+    display: inline-block;
+    flex-shrink: 0;
+    width: 1rem;
+    height: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url('../img/icons/calendar.svg');
+    margin-right: 0.5rem;
+}
+
+.experience li .description {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.92);
+}
